@@ -1,0 +1,22 @@
+GET http://localhost:3000/books/
+
+### POST
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "The Pragmatic Programmer",
+  "author": "Andy Hunt"
+}
+
+###
+PUT http://localhost:3000/books/2
+Content-Type: application/json
+
+{
+  "title": "Deep Work (Revised)",
+  "author": "Husni Fatah"
+}
+
+###
+DELETE http://localhost:3000/books/2
